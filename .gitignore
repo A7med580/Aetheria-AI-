@@ -1,0 +1,15 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Model artifacts (huge files, usually better to train on setup or download)
+*.h5
+*.pkl
+*.json
+!intents.json
+
+# System
+.DS_Store
