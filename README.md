@@ -55,4 +55,4 @@
 Distributed under the MIT License. See `LICENSE` for more information.
 
 ---
-Built with ❤️ by [Mohamed Ali](https://github.com/mohamedali)
+Built with ❤️ by [Ahmed Ali](https://github.com/mohamedali)
